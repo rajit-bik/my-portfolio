@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+
+
+    <style>
+        *{
+            margin-left: 40px;
+            margin-right: 40px;
+        }
+
+        #ul{
+            display: flex;
+            list-style-type: none;
+            gap: 0px;
+            margin: 0px;
+            justify-content: space-between;
+            /*border: 2px solid black;*/ 
+            padding: 0px;     
+            
+        }
+
+
+        #header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 0px;
+            width: 100%;
+            
+            background-color: white;
+        }
+
+        .p{
+            font-family: 'Dm sans',sans-serif;
+            margin-bottom: 10px;
+            font-size: 18px;
+            
+        }
+
+
+        .p2{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 45px;
+            margin-bottom: 0px;
+            margin-right: 0px;
+            font-weight:bold;
+        }
+        .p3{
+            font-family: 'dm sans', sans-serif;
+            margin-bottom: 0px;
+            margin-right: 0px;
+            font-size: 24px;
+            font-weight: 525;
+            margin-top: 8px;
+
+        }
+        .p4{
+            font-family: 'dm sans', sans-serif;
+            font-size: 16px;
+            font-size: 16px;
+            color: #8f8e8e;
+        }
+        
+        .child-1{
+            margin: 0px;
+            width: 50%;
+            
+            
+        }
+
+        .myWork{
+            text-decoration: none;
+            background-color: black;
+            padding: 12px;
+            border-radius: 14px;
+            color: white;
+            font-family: sans-serif;
+            border: 1.5px;
+            border: solid black 1.5px ;
+        }
+
+        .myWork:hover{
+            background-color: white;
+            color: black;
+            border: solid black 1.5px ;
+        }
+        
+        .contact{
+            text-decoration: none;
+            border: 1.5px solid black;
+            background-color: white;
+            padding: 12px;
+            border-radius: 14px;
+            color: black;
+            font-family: sans-serif;
+        }
+
+        .contact:hover{
+            background-color: black;
+            color: white;
+            border: solid black 1.5px ;
+        }
+
+
+        #hero{
+            display: flex;
+            height: 400px;
+            background-color: #8f8e8e20;
+            align-items: center;
+        }
+
+        
+        .child-2{
+            width: 50%;
+            height: 300px;
+            justify-items: end;
+        }
+
+        .child-3{
+            width: 60%;
+            height: 100%;
+            background-image: url(./image/Gemini_Generated_Image_bstjcmbstjcmbstj.png);
+            background-size:cover ;
+            background-position: top;
+            background-repeat: no-repeat;
+            border-radius: 18px;
+        }
+
+        #aM{
+            text-align: center;
+            font-family: sans-serif;
+            margin-top: 65px;
+        }
+        .aM{
+            margin-top: 22px;
+            display: flex;
+        }
+        .aM-child1{
+            width: 50%;
+            
+        }
+
+
+        .aM-child2{
+            width: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #8f8e8e16;
+            height: 225px;
+            margin: 0px;
+            flex-direction: column;
+            gap: 10px;
+            border-radius: 12px;
+            
+        }
+        
+        .aMp1{
+            font-family: sans-serif; 
+            font-size: 18px;
+            
+        }
+        .skill-level{
+            color: #8f8e8e;
+            margin: 0px;
+            
+            
+        }
+        .skill-name{
+            margin: 0px;
+            
+            
+        }
+        .skill{
+            border: 0.5px solid #8f8e8e99;
+            padding-left: 4px;
+            padding-right: 4px;
+            padding-bottom: 6px;
+            padding-top: 6px;
+            width: 65%;
+            border-radius: 8px;
+            
+            
+            /*margin-top: 12px;*/
+            
+        }
+
+        #myWork{
+             text-align: center;
+             margin-top: 65px;
+             margin-bottom: 8px;
+             font-family: sans-serif
+        }
+        .p-card{
+            display: flex;
+            justify-content: space-between;
+            margin-top: 45px;
+
+        }
+
+        .p-card1{
+            border: 1.5px solid #8f8e8e9c;
+            margin-top: 17px;
+            margin-left: 0px;
+            margin-right: 0px;
+            width: 250px;
+            height: 345px;
+            padding: 17px;
+            border-radius: 16px;
+            /*justify-items: center;*/
+            
+
+        }
+
+
+        .p-card2{
+            border: 1.5px solid #8f8e8e9c;
+            margin-top: 17px;
+            margin-left: 0px;
+            margin-right: 0px;
+            width: 250px;
+            height: 345px;
+            padding: 17px;
+            border-radius: 16px;
+            /*justify-items: center;*/
+            
+
+        }
+        .p-card3{
+            border: 1.5px solid #8f8e8e9c;
+            margin-top: 17px;
+            margin-left: 0px;
+            margin-right: 0px;
+            width: 250px;
+            height: 345px;
+            padding: 17px;
+            border-radius: 16px;
+            /*justify-items: center;*/
+            
+
+        }
+
+        .p-card4{
+            border: 1.5px solid #8f8e8e9c;
+            margin-top: 17px;
+            margin-left: 0px;
+            margin-right: 0px;
+            width: 250px;
+            height: 345px;
+            padding: 17px;
+            border-radius: 16px;
+            /*justify-items: center;*/
+            
+
+        }
+
+        .p-img1{
+            border: 1.5px solid #8f8e8e9c;
+            width: 250px;
+            height: 190px;
+            margin: 0px;
+            border-radius: 12px;
+             background-image: url(./image/imgonline-com-ua-twotoone-GcdHVlxy9CqAY.jpg);
+             background-size: contain;
+             background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .p-img2{
+            /* border: 1.5px solid #8f8e8e9c;*/
+            width: 250px;
+            height: 190px;
+            margin: 0px;
+            border-radius: 12px;
+             background-image: url(./image/clothing\ brand.png);
+             background-size: cover;
+             background-repeat: no-repeat;
+            background-position: left;
+        }.p-img3{
+            /*border: 1.5px solid #8f8e8e9c;*/
+            width: 250px;
+            height: 190px;
+            margin: 0px;
+            border-radius: 12px;
+             background-image: url(./image/dashboard.png);
+             background-size:cover;
+             background-repeat: no-repeat;
+            background-position: left;
+        }.p-img4{
+           /* border: 1.5px solid #8f8e8e9c;*/
+            width: 250px;
+            height: 190px;
+            margin: 0px;
+            border-radius: 12px;
+             background-image: url(./image/webpage.png);
+             background-size: cover;
+             background-repeat: no-repeat;
+            background-position: left;
+        }
+
+        .P-box{
+            display: flex;
+            margin: 0px;
+            gap: 10px;
+            padding: 0px;
+            justify-content: space-evenly;
+            margin-top: 7px;
+        }
+
+
+        .p-box{
+            border: 1.5px solid #8f8e8e ;
+            margin: 0%;
+            font-family: sans-serif;
+            color: #8f8e8e;
+            padding: 8px;
+            padding-bottom: 5px;
+            padding-top: 5px;
+            border-radius: 10px;
+            font-size: 12px;
+           /* background-color: #8f8e8e48;*/
+        
+        }
+
+
+
+        .p-box:hover{
+            background-color: black;
+            color: white;
+        }
+
+        .p1-box{
+            border: 1.5px solid #8f8e8e ;
+            margin: 0%;
+            font-family: sans-serif;
+            color: #8f8e8e;
+            padding: 8px;
+            padding-bottom: 5px;
+            padding-top: 5px;
+            border-radius: 10px;
+            font-size: 12px;
+           /* background-color: #8f8e8e48;*/
+        }
+        
+        
+        #contact{
+            text-align: center;
+            margin-top: 65px;
+            font-family: sans-serif;
+        }
+        .head{
+            display: flex;
+            gap: 4px;
+            
+            margin: 0px;
+            align-items: center;
+            margin-top: 20px;
+        }
+        .cM{
+            width: 100%;
+        }
+        .cM-child1{
+            width: 30%;
+        }
+
+        .cM-child2{
+            width: 70%;
+        }
+
+        .in{
+            display: flex;
+            margin: 0px;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .in-c1{
+            
+            height: 18px;
+            width: 18px;
+            margin: 0px;
+            margin-right: 8px;
+            background-image: url(./image/linked\ in.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            
+        }
+
+
+        .m{
+            display: flex;
+            margin: 0px;
+        }
+
+        .m-c1{
+            height: 18px;
+            width: 18px;
+            margin: 0px;
+            margin-right: 8px;
+            background-image: url(./image/mail.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+</head>
+<body>
+    
+        <div id="header">
+
+            <h2 style="font-family: 'Times New Roman', Times, serif;"> Portfolio</h2>
+            <ul id="ul">
+                <li> <a href="#myWork" style="text-decoration: none;color: #8f8e8e; margin: 0px; ">My Work</a></li>
+                <li> <a href="#aM" style="text-decoration: none;color: #8f8e8e; margin: 0px;">About</a></li>
+                <li> <a href="#contact" style="text-decoration: none;color: #8f8e8e; margin: 0px;">Contact</a></li>
+            </ul>
+
+        </div>
+
+
+        <div id="hero">
+            <div class="child-1">
+            <p class="p"> Hello, I'm </p>
+            <p class="p2">Rajit Bikram Thapa</p>
+            <p class="p3">UI/UX Desiginer</p>
+            <p class="p4">I design clean and user-friendly digital experiences that make an impact. With the some coding skills I also do code for projects.</p>
+            <br>
+            <br>
+            <a href="#myWork" class="myWork"> View my work</a>
+            <a href="#contact" class="contact"> Contact me</a>
+            </div>
+            <div class="child-2">
+                <div class="child-3">
+
+                </div>
+            </div>
+            
+        </div>
+
+        <h2 id="aM">About me</h2>
+        <hr>
+        <div class="aM">
+            <div class="aM-child1">
+                <p class="aMp1"> A little bit about me</p>
+                <p style="color: #8f8e8e;">I'm a UI/UX designer with a passion for clean interfaces and thoughtful experiences. I believe great design is invisible — it just works.</p>
+                <p style="color: #8f8e8e;">Currently expanding into front-end development with HTML, CSS, and JavaScript to bridge the gap between design and code.</p>
+            </div>
+
+            <div class="aM-child2">
+                <div class="skill"><span class="skill-name">Figma</span><span class="skill-level" style="padding-left: 280px;">Advanced</span></div>
+                <div class="skill"><span class="skill-name">UI/UX Design</span><span class="skill-level" style="padding-left: 225px;">Advanced</span></div>
+                <div class="skill"><span class="skill-name">HTML/CSS</span><span class="skill-level" style="padding-left: 245px;">Proficient</span></div>
+                <div class="skill"><span class="skill-name">JavaScript</span><span class="skill-level" style="padding-left: 260px;">Learning</span></div>
+            </div>
+        </div>
+
+        <h2 id="myWork">My projects</h2>
+        <hr>
+
+        <div class="p-card">
+            <div class="p-card1"> 
+                <div class="p-img1"></div>
+                <div class="head"><p style="margin: 0px; font-family: sans-serif;">Food Delivery App</p> <div class="p1-box" >Mobile</div> <div class="p1-box">UI/UX</div></div>
+                <p style="margin: 0px;margin-top: 10px; font-family: sans-serif; color: #8f8e8e;">A simple and convenient way to browse menus, order your favorite meals, and enjoy a seamless delivery experience.</p> 
+                <div class="P-box">
+                <div class="p-box"><a href="https://www.figma.com/design/ezfId2R5xPdtOwhO5lCJiM/mobile-ui?node-id=0-1&t=c3pKySgTJBo7bzOr-1" style="text-decoration: none; color: #8f8e8e; margin: 0px;">View in Figma</a></div>
+                </div>
+            </div>
+
+            <div class="p-card2">
+                <div class="p-img2"></div>
+                <div class="head"><p style="margin: 0px; font-family: sans-serif;">Clothing Brand</p> <div class="p1-box">Web</div><div class="p1-box">UI/UX</div></div>
+                <p style="margin: 0px;margin-top: 10px; font-family: sans-serif; color: #8f8e8e;">Discover stylish, high-quality clothing designed to elevate your everyday look with comfort and confidence.</p>
+                <div class="P-box">
+                  <div class="p-box"><a href="https://www.figma.com/design/LFCzOidzbOU0z4iWTx7Rd9/Rajit-s-site-UI?node-id=0-1&t=mHeTJhqeUAYjXSRV-1" style="text-decoration: none; color: #8f8e8e; margin: 0px; ">View in Figma</a></div>
+                </div>
+            </div>
+
+            <div class="p-card3">
+                <div class="p-img3"></div>
+                <div class="head"><p style="margin: 0px; font-family: sans-serif;">Fresh bite</p><div class="p1-box">UI/UX</div><div class="p1-box">Web</div></div>
+                <p style="margin: 0px;margin-top: 10px; font-family: sans-serif; color: #8f8e8e;">Fresh and delicious meals delivered to your doorstep with speed, simplicity, and a seamless ordering experience.</p>
+                <div class="P-box">
+                
+                <div class="p-box"><a href="https://www.figma.com/design/9johUIEowKNt0Q2x5e5e2K/Untitled?node-id=1-46&t=2E3krqXVDaGSlsT8-1" style="text-decoration: none; color: #8f8e8e; margin: 0px; ">View in Figma</a></div>
+                </div>
+            </div>
+
+
+            <div class="p-card4">
+                <div class="p-img4"></div>
+                <div class="head"><p style="margin: 0px; font-family: sans-serif;">Manufacturing / Tech</p> <div class="p1-box">Web</div><div class="p1-box">UI/UX</div></div>
+                <p style="margin: 0px;margin-top: 10px; font-family: sans-serif; color: #8f8e8e;">Driving the future of manufacturing through cutting-edge solutions, expertise, and reliable performance.</p>
+                <div class="P-box">
+                <div class="p-box"><a href="https://www.figma.com/design/vkc9gQcGrrVGaxvuMwznsZ/task?node-id=6-172&t=OzgV7iVusQrI7zU0-1" style="text-decoration: none; color: #8f8e8e; margin: 0px; ">View in Figma</a></div>
+                
+                </div>
+            </div>
+        </div>
+
+
+        <h2 id="contact">Get in touch</h2>
+        <hr>
+        <div class="cM">
+            <div class="cM-child1">
+                <p class="p2" style="margin: 0px; margin-top: 20px;"> Let's work together.</p>
+                <p style="font-family: sans-serif; margin: 0px; margin-top: 20px; color: #8f8e8e;">Open to freelance projects, full-time roles, and design collaborations.</p>
+                <br>
+                <div class="in"> <div class="in-c1"></div><a href="https://www.linkedin.com/in/rajit-bikram-thapa-a44787405?utm_source=share_via&utm_content=profile&utm_medium=member_ios" style="margin: 0px; text-decoration: none; color: rgb(0, 0, 0); font-family: sans-serif;">Linked in</a></div>
+                <div style="margin: 0px; font-family: sans-serif;" class="m"><div class="m-c1"></div> <div style="margin: 0px;">rajitbikramthapa@gmail.com </div></div>
+            </div>
+
+            <div class="cM-child2">
+
+            </div>
+
+        </div>
+</body>
+</html>
